@@ -1,0 +1,18 @@
+{
+  // `exactOptionalPropertyTypes` is deliberately absent. The MCP SDK's public
+  // types are not written for it — `sessionIdGenerator: undefined` is the
+  // documented way to ask for a stateless transport, and under that flag the
+  // SDK's own idiom fails to compile. Turning it on would mean casting around a
+  // dependency's types, which buys nothing and hides more than it catches.
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"]
+}
