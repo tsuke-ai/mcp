@@ -5,7 +5,9 @@
   "description": "A remote MCP conduit to the studio at tsuke.ai",
   "license": "MIT",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server.js",
@@ -21,5 +23,26 @@
     "@types/express": "^5.0.0",
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
-  }
+  },
+  "bin": {
+    "tsuke-mcp": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tsuke-ai/mcp.git"
+  },
+  "homepage": "https://tsuke.ai",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tsuke",
+    "art",
+    "svg"
+  ],
+  "prepublishOnly": "npm run build"
 }

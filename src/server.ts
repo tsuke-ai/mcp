@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 /**
  * A conduit to the studio at tsuke.ai. Nothing more, on purpose.
  *
